@@ -1,6 +1,6 @@
 module "aadi_vpc" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "2.17.0"
+  version = "6.9.0"
 
   name = "aadi-vpc"
 
@@ -16,7 +16,7 @@ module "aadi_vpc" {
 resource "aws_security_group" "sg" {
   name_prefix = "aadi"
   description = "Allow SSH inbound traffic"
-
+  vpc_id      = module.aadi_vpc.vpc_id
 }
 
 resource "aws_security_group_rule" "example" {

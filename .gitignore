@@ -1,4 +1,19 @@
-.terraform*
-terraform.tfstate*
-terraform.tfstate.backup
-.terraform.lock.hcl
+# Terraform working directories, state and saved plans
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Local inputs and credentials
+*.tfvars
+*.tfvars.json
+.terraformrc
+terraform.rc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
